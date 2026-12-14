@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.amx
+*.log
+*.dmp
+*.so
+*.dll
+*.exe
+*.pdb
+*.db
+*.sqlite
+/database/backups/
+/server-runtime/
+/models/*
+!/models/.gitkeep

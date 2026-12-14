@@ -1,0 +1,25 @@
+{
+  "name": "AETHER ROLEPLAY | Indonesian Modern Roleplay",
+  "language": "Indonesian",
+  "announce": false,
+  "max_players": 50,
+  "password": "",
+  "network": {
+    "port": 7777
+  },
+  "pawn": {
+    "legacy_plugins": [],
+    "main_scripts": [
+      "aether 1"
+    ],
+    "side_scripts": []
+  },
+  "rcon": {
+    "allow_teleport": false,
+    "enable": false,
+    "password": "CHANGE_THIS_DISABLED_RCON_PASSWORD"
+  },
+  "logging": {
+    "enable": true
+  }
+}

@@ -1,0 +1,18 @@
+services:
+  db:
+    image: mariadb:11.4
+    container_name: aether-rp-db
+    restart: unless-stopped
+    env_file: [.env]
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - aether_mariadb_data:/var/lib/mysql
+      - ./database/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+volumes:
+  aether_mariadb_data:
